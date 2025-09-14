@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "House Plan 1",
+    "description": "Spacious multi-bedroom modern home with open plan living",
+    "stories": 2,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 120,
+        "rooms": [
+          "4 Kitchen",
+          "Lounge",
+          "Dining",
+          "Garage",
+          "Laundry",
+          "Bathroom"
+        ]
+      },
+      {
+        "name": "First Floor",
+        "area": 100,
+        "rooms": [
+          "Bedroom",
+          "Bedroom",
+          "Bedroom",
+          "Bathroom",
+          "Study",
+          "Garage",
+          "twin room"
+        ]
+      }
+    ],
+    "totalArea": 220,
+    "dimensions": "15m x 20m",
+    "price": 2500,
+    "image": "/uploads/2225cb7dae5f0d5a838ac0c8f7a31732",
+    "featured": true,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "images": [
+      "http://localhost:3001/uploads/1757675169030-698876232.jpeg",
+      "http://localhost:3001/uploads/1757675169037-995416014.jpeg",
+      "http://localhost:3001/uploads/1757675169039-912052351.jpeg",
+      "http://localhost:3001/uploads/1757675169045-149267577.jpeg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "House Plan 2",
+    "description": "Charming 2-bedroom cottage with rustic appeal",
+    "stories": 1,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 120,
+        "rooms": [
+          "Bedroom",
+          "Bedroom",
+          "Bathroom",
+          "Kitchen",
+          "Lounge",
+          "Dining"
+        ]
+      }
+    ],
+    "totalArea": 120,
+    "dimensions": "12m x 10m",
+    "price": 1500,
+    "image": [
+      "http://localhost:3001/uploads/99403563e3f9f1ac740542b775643f68.jpeg"
+    ],
+    "featured": true,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "images": [
+      "http://localhost:3001/uploads/1757675191452-372980662.jpeg",
+      "http://localhost:3001/uploads/1757675191461-314631124.jpeg",
+      "http://localhost:3001/uploads/1757675191465-119428881.jpeg",
+      "http://localhost:3001/uploads/1757675191476-454342988.jpeg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "house plan 3",
+    "description": "Elegant 5-bedroom villa with pool and entertainment area",
+    "stories": 2,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 200,
+        "rooms": [
+          "Kitchen",
+          "Lounge",
+          "Dining",
+          "Study",
+          "Gym",
+          "Bathroom",
+          "Bathroom",
+          "Laundry"
+        ]
+      },
+      {
+        "name": "First Floor",
+        "area": 150,
+        "rooms": [
+          "Laundry",
+          "bedroom",
+          "Gaming Room"
+        ]
+      }
+    ],
+    "totalArea": 350,
+    "dimensions": "20m x 25m",
+    "price": 3600,
+    "image": "",
+    "featured": true,
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "images": [
+      "http://localhost:3001/uploads/1757675218514-725825050.jpeg",
+      "http://localhost:3001/uploads/1757675218521-693480907.jpeg",
+      "http://localhost:3001/uploads/1757675218528-638976296.jpeg",
+      "http://localhost:3001/uploads/1757675218535-156499055.jpeg",
+      "http://localhost:3001/uploads/1757675218542-678094882.jpeg",
+      "http://localhost:3001/uploads/1757675218550-828684487.jpeg",
+      "http://localhost:3001/uploads/1757675218556-774272769.jpeg",
+      "http://localhost:3001/uploads/1757675218562-663766949.jpeg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "house plan 4",
+    "description": "Compact and efficient 1-room living solution",
+    "stories": 1,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 60,
+        "rooms": [
+          "Bedroom",
+          "Bathroom",
+          "Kitchen",
+          "Lounge"
+        ]
+      }
+    ],
+    "totalArea": 60,
+    "dimensions": "8m x 7.5m",
+    "price": 1200,
+    "image": "http://localhost:3001/uploads/8df9724f046b848ec1f594640ddad9d4",
+    "featured": true,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "images": [
+      "http://localhost:3001/uploads/1757675237523-107909734.jpeg",
+      "http://localhost:3001/uploads/1757675237528-206256572.jpeg",
+      "http://localhost:3001/uploads/1757675237533-811440215.jpeg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "house plan 5",
+    "description": "Comfortable 3-bedroom duplex perfect for growing families",
+    "stories": 1,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 100,
+        "rooms": [
+          "Kitchen",
+          "Lounge",
+          "Dining",
+          "Garage",
+          "Bathroom"
+        ]
+      }
+    ],
+    "totalArea": 100,
+    "dimensions": "12m x 15m",
+    "price": 500,
+    "image": "http://localhost:3001/uploads/ef7c2cf7db6ce7f055accea8bdd2cfd2",
+    "featured": true,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "images": [
+      "http://localhost:3001/uploads/1757675251862-402956559.jpeg",
+      "http://localhost:3001/uploads/1757675251870-664087416.jpeg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "House plan 6",
+    "description": "Sustainable 2-bedroom home with solar panel integration",
+    "stories": 1,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 140,
+        "rooms": [
+          "Bedroom",
+          "Bedroom",
+          "Bathroom",
+          "Kitchen",
+          "Lounge",
+          "Dining",
+          "Study"
+        ]
+      }
+    ],
+    "totalArea": 140,
+    "dimensions": "14m x 10m",
+    "price": 9,
+    "image": "http://localhost:3001/uploads/1757601702800-981956738.jpeg",
+    "featured": false,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "images": [
+      "http://localhost:3001/uploads/1757675506390-222725505.jpeg",
+      "http://localhost:3001/uploads/1757675506400-435277699.jpeg",
+      "http://localhost:3001/uploads/1757675506407-292779936.jpeg",
+      "http://localhost:3001/uploads/1757675506416-321990665.jpeg",
+      "http://localhost:3001/uploads/1757675506424-149143248.jpeg"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Jay breezy",
+    "description": "kjhgf",
+    "stories": 1,
+    "floors": [
+      {
+        "name": "Ground Floor",
+        "area": 56,
+        "rooms": [
+          "coding room"
+        ]
+      }
+    ],
+    "totalArea": 56,
+    "dimensions": "15m x 20m",
+    "price": 3,
+    "images": [
+      "https://cedric-fullstack-copy.onrender.com/uploads/1757809750211-934268250.jpeg",
+      "https://cedric-fullstack-copy.onrender.com/uploads/1757809750220-434568581.jpeg",
+      "https://cedric-fullstack-copy.onrender.com/uploads/1757809750225-222340074.jpeg"
+    ],
+    "featured": true,
+    "bedrooms": 4,
+    "bathrooms": 5
+  }
+]
